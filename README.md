@@ -19,7 +19,7 @@ A complete development environment for deploying and managing smart contracts on
 - A wallet (MetaMask recommended)
 - Sepolia testnet ETH (available from faucets)
 
-## Quick Start
+## Quick Start  ( Installation )
 
 ```bash
 # Clone the repository
